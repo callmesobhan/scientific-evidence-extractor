@@ -26,9 +26,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/callmesobhan/evidencetrace-rag"
-Issues = "https://github.com/callmesobhan/evidencetrace-rag/issues"
-Documentation = "https://github.com/callmesobhan/evidencetrace-rag/blob/main/docs/known-issues.md"
+Homepage = "https://github.com/callmesobhan/scientific-evidence-extractor"
+Issues = "https://github.com/callmesobhan/scientific-evidence-extractor/issues"
+Documentation = "https://github.com/callmesobhan/scientific-evidence-extractor/blob/main/docs/known-issues.md"
 
 [project.optional-dependencies]
 # Dense retrieval + chunk index (LlamaIndex)
