@@ -251,7 +251,7 @@ both sides of the split, and several headline metrics (provenance pass rate, val
 are consistency checks that cannot fail the way an extractor fails. The independent annotators are also LLM agents.
 
 **Adjudication.** All 158 places where the system and the blind annotators disagreed were judged on
-[the review page](https://callmesobhan.github.io/evidencetrace-rag/adjudication.html) (verdicts and notes:
+[the review page](https://callmesobhan.github.io/scientific-evidence-extractor/adjudication.html) (verdicts and notes:
 [data/m1/independent/adjudication/](data/m1/independent/adjudication/README.md)). Applying them, the frozen system's F1 on the 55 unseen papers is
 **0.837 [0.786, 0.884]** instead of 0.785: 22 of the 129 annotator-only "misses" were annotator over-inclusion, and 17 of the 29 system-only
 "false positives" were real estimates. This corrects only the disagreements (an estimate both sides missed stays invisible), the caveats below still apply.
